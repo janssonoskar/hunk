@@ -237,6 +237,128 @@ export const THEMES: AppTheme[] = [
   ),
   withLazySyntaxStyle(
     {
+      id: "pierre",
+      label: "Pierre",
+      appearance: "dark",
+      // Surfaces map to Pierre VS Code / Zed: editor.background, sideBar.background,
+      // input.background, editorIndentGuide.activeBackground.
+      background: "#070707",
+      panel: "#141415",
+      panelAlt: "#1f1f21",
+      border: "#2e2e30",
+      // Accent is Pierre's signature blue (focusBorder, button.background,
+      // tab.activeBorderTop). accentMuted is selection.background.
+      accent: "#009fff",
+      accentMuted: "#19283c",
+      text: "#fbfbfb",
+      muted: "#84848a",
+      // addedBg/removedBg and addedContentBg/removedContentBg are Pierre's
+      // created/deleted colors blended with the editor background at 10%
+      // (created.background) and 30% (created.border) alpha, the same two-tone
+      // Pierre exposes in Zed. contextBg/lineNumberBg are local choices since
+      // Pierre has no distinct "context row" color.
+      addedBg: "#061b18",
+      removedBg: "#200b0d",
+      contextBg: "#0c0c0d",
+      addedContentBg: "#05423a",
+      removedContentBg: "#511217",
+      contextContentBg: "#141415",
+      // Sign + badge colors are Pierre's gitDecoration foregrounds.
+      addedSignColor: "#00cab1",
+      removedSignColor: "#ff2e3f",
+      lineNumberBg: "#0c0c0d",
+      lineNumberFg: "#79797f",
+      selectedHunk: "#19283c",
+      badgeAdded: "#00cab1",
+      badgeRemoved: "#ff2e3f",
+      badgeNeutral: "#adadb1",
+      fileNew: "#00cab1",
+      fileDeleted: "#ff2e3f",
+      fileRenamed: "#ffca00",
+      fileModified: "#009fff",
+      fileUntracked: "#00cab1",
+      // Notes borrow Pierre's function purple as a third accent next to
+      // blue (UI) and teal (added).
+      noteBorder: "#9d6afb",
+      noteBackground: "#1a1226",
+      noteTitleBackground: "#251735",
+      noteTitleText: "#e2d2ff",
+    },
+    {
+      default: "#fbfbfb",
+      keyword: "#ff678d",
+      string: "#5ecc71",
+      comment: "#84848a",
+      number: "#68cdf2",
+      function: "#9d6afb",
+      property: "#ffa359",
+      type: "#d568ea",
+      punctuation: "#79797f",
+    },
+  ),
+  withLazySyntaxStyle(
+    {
+      id: "pierre-light",
+      label: "Pierre Light",
+      appearance: "light",
+      // Surfaces map to Pierre Light VS Code / Zed: editor.background,
+      // sideBar.background, input.background, editorIndentGuide.activeBackground.
+      background: "#ffffff",
+      panel: "#f8f8f8",
+      panelAlt: "#f2f2f3",
+      border: "#dbdbdd",
+      // Accent is Pierre's signature blue; accentMuted is selection.background.
+      accent: "#009fff",
+      accentMuted: "#dfebff",
+      text: "#070707",
+      muted: "#84848a",
+      // addedBg/removedBg and addedContentBg/removedContentBg use the same
+      // 10% / 30% blend over white as the dark variant; contextBg/lineNumberBg
+      // are local choices (Pierre has no distinct "context row" color).
+      addedBg: "#e5faf7",
+      removedBg: "#ffeaeb",
+      contextBg: "#fafafa",
+      addedContentBg: "#b2efe7",
+      removedContentBg: "#ffbfc5",
+      contextContentBg: "#ffffff",
+      // Pierre Light deliberately uses darker green / red for in-editor diff
+      // text (markup.inserted.diff, markup.deleted.diff) so signs stay readable
+      // on a white background.
+      addedSignColor: "#199f43",
+      removedSignColor: "#d52c36",
+      lineNumberBg: "#fafafa",
+      lineNumberFg: "#8e8e95",
+      selectedHunk: "#dfebff",
+      badgeAdded: "#199f43",
+      badgeRemoved: "#d52c36",
+      badgeNeutral: "#6c6c71",
+      // File-state pills match Pierre's gitDecoration foregrounds, which keep
+      // the teal/blue/yellow identity even on the light surface.
+      fileNew: "#00cab1",
+      fileDeleted: "#ff2e3f",
+      fileRenamed: "#ffca00",
+      fileModified: "#009fff",
+      fileUntracked: "#00cab1",
+      // Notes borrow Pierre Light's function purple (semanticTokenColors.function).
+      noteBorder: "#7b43f8",
+      noteBackground: "#f2ecfe",
+      noteTitleBackground: "#e4d9fd",
+      noteTitleText: "#3b1d8c",
+    },
+    {
+      default: "#070707",
+      keyword: "#fc2b73",
+      string: "#199f43",
+      comment: "#84848a",
+      number: "#1ca1c7",
+      function: "#7b43f8",
+      property: "#d47628",
+      type: "#c635e4",
+      punctuation: "#79797f",
+    },
+  ),
+  withLazySyntaxStyle(
+    {
       id: "ember",
       label: "Ember",
       appearance: "dark",

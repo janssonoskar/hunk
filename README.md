@@ -119,7 +119,7 @@ You can persist preferences to a config file:
 Example:
 
 ```toml
-theme = "graphite"   # graphite, midnight, paper, ember
+theme = "graphite"   # graphite, midnight, paper, ember, pierre, pierre-light
 mode = "auto"        # auto, split, stack
 vcs = "git"          # git, jj
 watch = false

@@ -6,6 +6,8 @@ All notable user-visible changes to Hunk are documented in this file.
 
 ### Added
 
+- Added the Pierre Dark and Pierre Light themes, ported from the official Pierre VS Code and Zed extensions.
+
 ### Changed
 
 ### Fixed
