@@ -261,7 +261,7 @@ export const THEMES: AppTheme[] = [
       removedBg: "#200b0d",
       contextBg: "#0c0c0d",
       addedContentBg: "#05423a",
-      removedContentBg: "#511217",
+      removedContentBg: "#521318",
       contextContentBg: "#141415",
       // Sign + badge colors are Pierre's gitDecoration foregrounds.
       addedSignColor: "#00cab1",
@@ -319,7 +319,7 @@ export const THEMES: AppTheme[] = [
       removedBg: "#ffeaeb",
       contextBg: "#fafafa",
       addedContentBg: "#b2efe7",
-      removedContentBg: "#ffbfc5",
+      removedContentBg: "#ffc0c5",
       contextContentBg: "#ffffff",
       // Pierre Light deliberately uses darker green / red for in-editor diff
       // text (markup.inserted.diff, markup.deleted.diff) so signs stay readable
